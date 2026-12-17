@@ -1,6 +1,7 @@
 import LOGOS from "@assets/Logos"
 import SCREENSHOTS from "@assets/Shots"
 import MOCKUPS from "@assets/Mockup"
+import SKILLS from "@/assets/skills";
 import SKILL_STACK from "@/constants/skillStack";
 import { buildTechStack } from "@/utils/commonUtils";
 
@@ -90,6 +91,18 @@ export const TECH_STACK = {
 
     // Additional Skills
     ...buildTechStack(SKILL_STACK.AdditionalSkillsStack),
+
+    // Project-specific Technologies
+    GeminiAI: {
+        title: "Gemini 1.5 Flash",
+        description: "Google's multimodal AI model used for automated before-and-after completion evidence verification.",
+        icon: SKILLS.GeminiIcon,
+    },
+    Leaflet: {
+        title: "Leaflet",
+        description: "Lightweight open-source JavaScript library for interactive, mobile-friendly maps and geo-discovery.",
+        icon: SKILLS.LeafletIcon,
+    },
 };
 //#endregion
 
@@ -286,6 +299,51 @@ export const PROJECTS_LIST: IProject[] = [
             {
                 title: "Interactive Community Engagement",
                 description: "Engaging comment feeds, like systems, and author analytics dashboards to track reader reach."
+            },
+            COMMON_FEATURES.SECURE_AUTH,
+            COMMON_FEATURES.REST_API,
+            COMMON_FEATURES.PERFORMANCE,
+        ],
+        logoSize: 90,
+        versions: [],
+    },
+    {
+        isHidden: false,
+        name: "CivicFix",
+        shortDescription: "Full-stack urban issue management platform with role-based workflows, Leaflet maps, and Gemini AI verification.",
+        description: "A full-stack civic complaint management platform connecting citizens, municipal officers, and field workers through a transparent issue-reporting and resolution workflow. Citizens submit local infrastructure complaints with GPS coordinates and photographs, discover nearby issues, and upvote priorities. Officers manage assignments and overrides via interactive Leaflet maps, while field workers upload completion evidence validated by GPS proximity (<100m) and Google Gemini 1.5 Flash before-and-after AI verification.",
+        logoImage: LOGOS.CivicFixLogo,
+        previewImage: SCREENSHOTS.CivicFixShots,
+        deviceMockupImage: MOCKUPS.ClimateMockup,
+        theme: "emerald",
+        status: "completed",
+        liveUrl: "https://github.com/krishkantrai27/Civic",
+        sourceUrl: "https://github.com/krishkantrai27/Civic",
+        technologies: [
+            TECH_STACK.Java,
+            TECH_STACK.SpringBoot,
+            TECH_STACK.Reactjs,
+            TECH_STACK.SpringSecurity,
+            TECH_STACK.JWTAuthentication,
+            TECH_STACK.RESTAPIs,
+            TECH_STACK.MySQL,
+            TECH_STACK.GeminiAI,
+            TECH_STACK.Leaflet,
+            TECH_STACK.Vite,
+            TECH_STACK.Maven,
+        ],
+        features: [
+            {
+                title: "Role-Based Civic Workflows",
+                description: "Dedicated dashboards and access controls for Citizens, Officers, and Field Workers powered by Spring Security and JWT."
+            },
+            {
+                title: "AI-Assisted Evidence Verification",
+                description: "Compares citizen before-photos and worker after-photos using Google Gemini 1.5 Flash alongside <100m GPS proximity checks."
+            },
+            {
+                title: "Interactive Maps & Geo-Discovery",
+                description: "Leaflet-powered complaint maps with radius-based nearby issue discovery, citizen upvoting, and officer assignment tracking."
             },
             COMMON_FEATURES.SECURE_AUTH,
             COMMON_FEATURES.REST_API,

@@ -16,6 +16,7 @@ import AstroIcon from "./astrojs.svg";
 import PreactIcon from "./preactjs.svg";
 import TailwindIcon from "./tailwind.svg";
 import MaplibreIcon from "./maplibre.svg";
+import LeafletIcon from "./leaflet.svg";
 import GSAPIcon from "./gsap.svg";
 
 // Backend & APIs
@@ -24,6 +25,7 @@ import SpringSecurityIcon from "./spring-security.svg";
 import JwtIcon from "./jwt.svg";
 import RestApiIcon from "./restapi.svg";
 import OllamaIcon from "./ollama.svg";
+import GeminiIcon from "./gemini.svg";
 import RagIcon from "./rag.svg";
 import EthereumIcon from "./ethereum.svg";
 
@@ -69,12 +71,14 @@ export default {
     PreactIcon,
     TailwindIcon,
     MaplibreIcon,
+    LeafletIcon,
     GSAPIcon,
     SpringBootIcon,
     SpringSecurityIcon,
     JwtIcon,
     RestApiIcon,
     OllamaIcon,
+    GeminiIcon,
     RagIcon,
     EthereumIcon,
     MysqlIcon,

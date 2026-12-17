@@ -49,6 +49,12 @@ PROJECTS
 - Established CropRegistry.sol smart contract recording crop origin and ownership immutably on-chain, exposed through REST endpoints.
 - Crafted wallet-based order pipeline with live status tracking from PENDING through DELIVERED for seamless buyer-seller transactions.
 
+3. CivicFix (Spring Boot, React.js, MySQL, Spring Security, JWT, Gemini AI), Jan 2026 - Apr 2026
+- Engineered a full-stack civic issue management platform using React.js and Spring Boot, implementing 3 role-based dashboards for Citizens, Officers, and Field Workers.
+- Developed 14 REST API endpoints using Spring Data JPA and MySQL for complaint CRUD operations, upvoting, geolocation-based discovery, worker assignment, and status tracking.
+- Integrated Google Gemini 1.5 Flash for AI-powered before-and-after image verification, combining visual evidence analysis with GPS proximity validation using a 100-metre threshold.
+- Implemented JWT-based authentication and Spring Security RBAC, incorporating officer-led manual review for uncertain or failed AI verification results.
+
 ACHIEVEMENTS
 - AWS Certified Cloud Practitioner : Amazon Web Services, Mar 2026
 - Data Structures and Algorithms : Solved 400+ problems on LeetCode.
