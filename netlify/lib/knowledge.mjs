@@ -55,6 +55,13 @@ PROJECTS
 - Integrated Google Gemini 1.5 Flash for AI-powered before-and-after image verification, combining visual evidence analysis with GPS proximity validation using a 100-metre threshold.
 - Implemented JWT-based authentication and Spring Security RBAC, incorporating officer-led manual review for uncertain or failed AI verification results.
 
+4. Blog Application / Bloggy (Spring Boot, React 18, Vite, Tailwind CSS, Spring Security, JWT, MySQL)
+- GitHub: https://github.com/krishkantrai27/blog-application
+- Built a modern full-stack blogging platform with a dark-theme ("Digital Obsidian") React 18 and Vite frontend paired with a Spring Boot REST API backend.
+- Implemented JWT-based user registration and login using Spring Security with encrypted passwords, protecting post publishing and comment moderation routes.
+- Developed full CRUD operations for blog posts and categories using Spring Data JPA, Hibernate, and MySQL, including custom cover image uploads.
+- Added an interactive commenting system and dedicated author dashboards to manage published content and track reader engagement.
+
 ACHIEVEMENTS
 - AWS Certified Cloud Practitioner : Amazon Web Services, Mar 2026
 - Data Structures and Algorithms : Solved 400+ problems on LeetCode.
