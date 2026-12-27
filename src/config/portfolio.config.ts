@@ -107,7 +107,7 @@ export const footerConfig = {
         },
         {
             label: "Instagram",
-            url: "https://www.instagram.com/_krish_kant/",
+            url: "https://www.instagram.com/_having_me/",
             icon: InstagramIconRaw
         }
     ],
